@@ -1,0 +1,111 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Mini Store</title>
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/css/bootstrap.min.css"
+    />
+    <link rel="stylesheet" href="./css/style.css" />
+  </head>
+  <body>
+    <div class="container-your-cart"></div>
+    <div
+      class="container-fluid d-flex flex-column gap-2 border border-info rounded-3 py-3"
+    >
+      <div
+        class="mini-store d-flex justify-content-between align-items-center px-3 border border-info rounded-3 py-2"
+      >
+        <div class="text-content">Mini store</div>
+        <div class="icon-cart rounded-3">
+          <svg
+            xmlns="http://www.w3.org/2000/svg"
+            width="32px"
+            height="32px"
+            viewBox="0 0 24 24"
+          >
+            <path d="M0 0h24v24H0z" fill="none" />
+            <g fill="none">
+              <path
+                fill="currentColor"
+                d="M21.03 13.6c1.27-3.32 1.9-4.98 1.22-6.2a3 3 0 0 0-.28-.42c-.89-1.1-2.66-1.12-6.21-1.18l-5.08-.08c-3.08-.04-4.62-.07-5.52.85l-.25.3c-.78 1.03-.52 2.55-.01 5.59c.37 2.2.55 3.31 1.29 4q.1.11.24.2c.8.62 1.92.62 4.16.62h5.08c1.82 0 2.73 0 3.45-.44l.26-.18c.67-.52 1-1.37 1.65-3.07"
+                opacity=".2"
+              />
+              <path
+                stroke="currentColor"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                stroke-width="1.5"
+                d="m4.96 12.09l-.84-6.14h11.26c3.52 0 5.28 0 6.17 1.05a3 3 0 0 1 .37.54c.65 1.21.01 2.85-1.26 6.13c-.64 1.64-.96 2.46-1.6 2.97q-.16.12-.33.22c-.71.42-1.59.42-3.35.42H10.9c-2.5 0-3.74 0-4.59-.74s-1.02-1.98-1.35-4.45"
+              />
+              <path
+                stroke="currentColor"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                stroke-width="1.5"
+                d="M4.6 9.25L3.94 4.9a2.45 2.45 0 0 0-2.42-2.1"
+              />
+              <circle
+                cx="8.25"
+                cy="19.11"
+                r="1.83"
+                stroke="currentColor"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                stroke-width="1.5"
+                transform="rotate(90 8.25 19.1)"
+              />
+              <circle
+                cx="17.27"
+                cy="19.11"
+                r="1.83"
+                stroke="currentColor"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                stroke-width="1.5"
+                transform="rotate(90 17.27 19.1)"
+              />
+              <path
+                stroke="currentColor"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                stroke-width="1.5"
+                d="M10.08 11.61h5.6m-2.8 2.81v-5.6"
+              />
+            </g>
+          </svg>
+        </div>
+      </div>
+      <input
+        type="text"
+        placeholder="Search"
+        class="search-product w-100 p-3"
+      />
+      <div class="classification w-100 d-flex justify-content-between">
+        <select
+          class="sort-price border border-info rounded-3 p-2 bg-secondary text-light"
+        >
+          <option value="default">sort by price</option>
+          <option value="low">low to high</option>
+          <option value="high">high to low</option>
+        </select>
+        <select
+          class="catagory border border-info rounded-3 p-2 bg-secondary text-light"
+        >
+          <option value="all">all</option>
+          <option value="phones">phones</option>
+          <option value="laptops">laptops</option>
+          <option value="audio">audio</option>
+          <option value="shoes">shoes</option>
+          <option value="watches">watches</option>
+        </select>
+      </div>
+      <div class="row container-cards g-3 p-3"></div>
+    </div>
+
+    <script src="https://code.iconify.design/iconify-icon/2.1.0/iconify-icon.min.js"></script>
+    <script src="./js/script.js"></script>
+  </body>
+</html>
